@@ -31,6 +31,7 @@ python run_A0b.py --test-root <資料集>/9_30_test_set/test --reference submiss
 | `--reference` | 隊友模型的提交檔（SHA-256 `8dfe0849…`），隊長會另外提供 |
 | `--device` | `0` 是第一張 GPU；`cpu` 也能跑，但很慢，而且 YOLO 輸出不一定與 GPU 逐位元相同 |
 | `--yolo-preds` | 選用。直接用現成的 `baseline_all_test_final.json`，跳過 YOLO 那一步（沒有 GPU 時用來檢查後面幾步） |
+| `--from-stack` | 選用。只跑步驟 7：拿現成的 `stack_v2_submission.json` 與 `--reference` 做聯集，幾秒鐘。例：`python run_A0b.py --test-root <…>/test --from-stack out_A0b/stack/stack_v2_submission.json --reference submission_current_model_compact.json --out out_A0b_union` |
 
 **執行位置**：程式會把中間檔寫進本資料夾的 `outputs/phase0/07_testset/` 與 `derived/ir_gray/`（原程式讀這兩個固定路徑），其他輸出都寫在 `--out`。
 
@@ -41,7 +42,7 @@ python run_A0b.py --test-root <資料集>/9_30_test_set/test --reference submiss
 | DINOv2 embedding | `out_A0b/cands/baseline_all_test_final_emb_EO.npz`、`…_emb_EO_rest.npz` |
 | **stack_v2** | `out_A0b/stack/stack_v2_submission.json` |
 | **hybrid** | `out_A0b/union/hybrid_hotspot_union_submission.json` |
-| 執行紀錄 | `out_A0b/run_A0b_report.json`（每一步是否相同、秒數、機器） |
+| 執行紀錄 | `out_A0b/run_A0b_report.json`（每個輸出的 SHA-256、是否與原檔相同、秒數、機器） |
 
 ## 步驟
 
@@ -76,7 +77,7 @@ python run_A0b.py --test-root <資料集>/9_30_test_set/test --reference submiss
 
 時間與機器：
 
-- 共 50 分 29 秒，其中 DINOv2 embedding 約 49 分，stack_v2 13 秒。
+- 用最終版 zip 在全新資料夾跑：共 48 分 33 秒（Python 計時 2,913 秒），其中 DINOv2 embedding 47 分、stack_v2 12 秒。報告在 `out_A0b/run_A0b_report.json`，每個輸出都記了 SHA-256。
 - 機器：Intel Core i5-1235U 筆電，只用 CPU。
 - 若在 GPU 機器上跑，YOLO 與 DINOv2 都會快很多。
 
