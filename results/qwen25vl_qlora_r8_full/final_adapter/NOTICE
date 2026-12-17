@@ -1,0 +1,4 @@
+Qwen is licensed under the Qwen RESEARCH LICENSE AGREEMENT, Copyright (c) Alibaba Cloud. All Rights Reserved.
+
+This folder holds a QLoRA adapter (r = 8) that the team fine-tuned on Qwen/Qwen2.5-VL-3B-Instruct for non-commercial research in the AI CUP 2026 competition. Built with Qwen.
+The full agreement is in LICENSE_Qwen (downloaded from https://huggingface.co/Qwen/Qwen2.5-VL-3B-Instruct/blob/main/LICENSE).

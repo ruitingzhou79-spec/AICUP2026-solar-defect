@@ -149,3 +149,10 @@ powershell -ExecutionPolicy Bypass -File run_all.ps1
 - hotspot 依色彩域與規則選句（A2、A3）。
 
 A0a 的 Qwen2.5-VL 文字只出現在中間檔，A2 之前已全部被取代。
+
+## 9. 授權聲明
+
+- 本資料夾的 Qwen2.5-VL LoRA adapter（`results\qwen25vl_qlora_r8_full\final_adapter\`）**Built with Qwen**。Qwen is licensed under the Qwen RESEARCH LICENSE AGREEMENT, Copyright (c) Alibaba Cloud. All Rights Reserved. 授權全文與 NOTICE 放在同一資料夾（`LICENSE_Qwen`、`NOTICE`），僅供非商業研究與評估使用。
+- YOLO 模型以 Ultralytics（AGPL-3.0）訓練與推論；本隊以此訓練的程式碼與權重全部公開於本 repository。
+- DINOv2（Apache-2.0）權重由程式執行時自 Hugging Face 下載，本資料夾不再散布。
+- PVF-10 資料集（作者自訂授權：非商業研究免費使用、須引用論文）不隨本資料夾散布；本資料夾只含以其訓練的分類器權重。
