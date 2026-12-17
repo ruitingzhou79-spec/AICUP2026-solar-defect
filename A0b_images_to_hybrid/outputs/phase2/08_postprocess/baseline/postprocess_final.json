@@ -1,0 +1,45 @@
+{
+ "thresholds": {
+  "solar_panel": 0.67,
+  "crack": 0.08,
+  "hotspot": 0.6699999999999999
+ },
+ "margins": {
+  "EO": [
+   0.5,
+   0.75,
+   0.75,
+   1.25,
+   1.0
+  ],
+  "IR": [
+   0.5,
+   0.5,
+   0.75,
+   0.75,
+   0.75
+  ]
+ },
+ "steps": [
+  "nms",
+  "cross_anom",
+  "margin"
+ ],
+ "margin_factor": 0.5,
+ "size_edges": [
+  20,
+  40,
+  80,
+  160
+ ],
+ "cv_estimate": {
+  "final": 0.7958,
+  "F1_macro": 0.9054,
+  "F1_micro": 0.9491,
+  "text": 0.5402,
+  "F1_solar_panel": 0.9503,
+  "F1_crack": 0.8693,
+  "F1_hotspot": 0.8973
+ },
+ "note": "variant V7 selected by leave-one-fold-out CV (p2_8)"
+}

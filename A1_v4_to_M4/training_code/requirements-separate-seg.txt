@@ -1,0 +1,10 @@
+# Install a CUDA-enabled torch + torchvision first, appropriate for your Linux GPU.
+# Dedicated environment; do not install albumentations (its defaults add local CLAHE/blur).
+ultralytics==8.4.177
+cloudpickle>=3.1.1
+shapely==2.2.0
+numpy
+scipy
+pillow
+matplotlib
+PyYAML

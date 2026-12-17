@@ -1,0 +1,19 @@
+# A0b — verified with Python 3.13.2 on Windows 11 (CPU). These are the versions actually imported at run time.
+# The YOLO step needs a CUDA build of torch on a GPU machine (the original test inference ran on an A100 with torch 2.14.1+cu130,
+# Python 3.11.17); install torch/torchvision from https://pytorch.org for your CUDA version first, then this file.
+numpy==2.5.3
+scipy==1.18.1
+pandas==3.0.5
+scikit-learn==1.9.1
+opencv-python==4.13.0.92
+shapely==2.2.0
+threadpoolctl==3.6.0
+joblib==1.6.0
+torch==2.14.1
+torchvision==0.29.1
+ultralytics==8.4.177
+transformers==5.19.0
+safetensors==0.8.0
+huggingface_hub==1.33.0
+pillow==12.2.0
+PyYAML==6.0.3

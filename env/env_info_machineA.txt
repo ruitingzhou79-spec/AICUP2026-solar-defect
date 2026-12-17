@@ -1,0 +1,93 @@
+﻿
+主機名稱:             LAPTOP-REAASGF1
+作業系統名稱:         Microsoft Windows 11 家用版
+OS 版本:              10.0.26300 N/A 組建 26300
+作業系統製造商:       Microsoft Corporation
+作業系統設定:         獨立工作站
+作業系統組建類型:     Multiprocessor Free
+註冊的擁有者:         User
+註冊公司:             N/A
+產品識別碼:           00342-21073-68391-AAOEM
+原始安裝日期:         2025/5/1, 上午 05:39:51
+系統開機時間:         2026/12/12, 上午 05:44:31
+系統製造商:           ASUSTeK COMPUTER INC.
+系統型號:             Vivobook_ASUSLaptop K3605ZF_K3605ZF
+系統類型:             x64-based PC
+處理器:               已安裝 1 處理器。
+                      [01]: Intel64 Family 6 Model 154 Stepping 3 GenuineIntel ~2000 Mhz
+BIOS 版本:            American Megatrends International, LLC. K3605ZF.306, 2023/4/28
+Windows 目錄:         C:\WINDOWS
+系統目錄:             C:\WINDOWS\system32
+開機裝置:             \Device\HarddiskVolume1
+系統地區設定:         zh-tw;中文 (台灣)
+輸入法地區設定:       zh-tw;中文 (台灣)
+時區:                 (UTC+08:00) 台北
+實體記憶體總計:       16,058 MB
+可用實體記憶體:       2,339 MB
+虛擬記憶體: 大小上限: 31,418 MB
+虛擬記憶體: 可用:     9,793 MB
+虛擬記憶體: 使用中:   21,625 MB
+分頁檔位置:           C:\pagefile.sys
+網域:                 WORKGROUP
+登入伺服器:           \\LAPTOP-REAASGF1
+Hotfix:               已安裝 5 Hotfix。
+                      [01]: KB5137299
+                      [02]: KB5054156
+                      [03]: KB5121794
+                      [04]: KB5143579
+                      [05]: KB5135565
+網路卡:               已安裝 2 NIC。
+                      [01]: LogMeIn Hamachi Virtual Ethernet Adapter
+                            連線名稱:           Hamachi
+                            狀態:               硬體不存在
+                      [02]: MediaTek Wi-Fi 6E MT7902 Wireless LAN Card
+                            連線名稱:           Wi-Fi
+                            DHCP 已啟用:          是
+                            DHCP 伺服器:        172.30.32.254
+                            IP 位址
+                            [01]: 172.30.32.18
+                            [02]: fe80::99a7:2901:919d:a69
+虛擬化型安全性:       狀態: 執行中
+                      必要安全性內容:
+                      可用安全性內容:
+                            基底虛擬化支援
+                            安全開機
+                            DMA 保護
+                            UEFI 代碼唯讀
+                            模式型執行控制
+                            APIC 虛擬化
+                      Services Configured:
+                            Hypervisor 強制執行程式碼完整性
+                      Services Running:
+                            Hypervisor 強制執行程式碼完整性
+                      App Control for Business policy: 強制
+                      App Control for Business user mode policy: 關
+                      安全性功能已啟用:
+Hyper-V 需求:         偵測到 Hypervisor。將不會顯示 Hyper-V 所需的功能。
+
+Name                                 NumberOfCores NumberOfLogicalProcessors
+----                                 ------------- -------------------------
+12th Gen Intel(R) Core(TM) i5-12450H             8                        12
+
+
+Wed Dec 16 23:50:27 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 555.97                 Driver Version: 555.97         CUDA Version: 12.5     |
+|-----------------------------------------+------------------------+----------------------+
+| GPU  Name                  Driver-Model | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA GeForce RTX 2050      WDDM  |   00000000:01:00.0 Off |                  N/A |
+| N/A   54C    P0             11W /   55W |       0MiB /   4096MiB |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+                                                                                         
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI        PID   Type   Process name                              GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+Python 3.11.16

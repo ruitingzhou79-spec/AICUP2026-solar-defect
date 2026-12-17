@@ -1,0 +1,145 @@
+{
+ "method": "nested_source_vote",
+ "sklearn_version": "1.9.1",
+ "parameters": {
+  "max_iter": 150,
+  "learning_rate": 0.05,
+  "max_leaf_nodes": 7,
+  "min_samples_leaf": 40,
+  "l2_regularization": 10.0,
+  "class_weight": null,
+  "early_stopping": false
+ },
+ "rule": "per head: threshold -> label-only NMS (IoU>0.5); per bundle: votes >= floor(n/2)+1; across 5 bundles: >= 3",
+ "heads": [
+  {
+   "bundle": 0,
+   "calibration_fold": 1,
+   "file": "outer0_cal1.joblib",
+   "threshold": 0.035224461853980205,
+   "sha256": "bf7af44a81bebd866da7908dcabcd7919379325746763d07fec1f164374ff08a",
+   "seed": 20261111
+  },
+  {
+   "bundle": 0,
+   "calibration_fold": 2,
+   "file": "outer0_cal2.joblib",
+   "threshold": 0.14255020650428094,
+   "sha256": "632f66f6bf70528d7876b727876f6251052ec525e28fc081f403a622d5dbc0d8",
+   "seed": 20261111
+  },
+  {
+   "bundle": 0,
+   "calibration_fold": 3,
+   "file": "outer0_cal3.joblib",
+   "threshold": 0.004295238544913635,
+   "sha256": "d2b167fc515046532150a012c03e678380a44d6d6e6386d5c271c8e78f0a5b28",
+   "seed": 20261111
+  },
+  {
+   "bundle": 1,
+   "calibration_fold": 0,
+   "file": "outer1_cal0.joblib",
+   "threshold": 0.011960293317587726,
+   "sha256": "628fdd1b744a34872f53945378640fbf8272157cfc981099d1c6abf11ebb74e1",
+   "seed": 20261112
+  },
+  {
+   "bundle": 1,
+   "calibration_fold": 2,
+   "file": "outer1_cal2.joblib",
+   "threshold": 0.020624871819020407,
+   "sha256": "1483f960b123e6197977aef11000809ce39f0203a08bc0850f91ee48805b9ceb",
+   "seed": 20261112
+  },
+  {
+   "bundle": 1,
+   "calibration_fold": 3,
+   "file": "outer1_cal3.joblib",
+   "threshold": 0.014710956404044972,
+   "sha256": "8411762d4b99a3558949eef8d8b114e9b488276ddbfbe33a62082e34d730bbce",
+   "seed": 20261112
+  },
+  {
+   "bundle": 2,
+   "calibration_fold": 0,
+   "file": "outer2_cal0.joblib",
+   "threshold": 0.02872538847372169,
+   "sha256": "fe464eb5fc070b0abe640163f6bfbd0b067d78e8c99bade1f6864300918d948e",
+   "seed": 20261113
+  },
+  {
+   "bundle": 2,
+   "calibration_fold": 1,
+   "file": "outer2_cal1.joblib",
+   "threshold": 0.05956521761179148,
+   "sha256": "1e5c038ce8f7efbd1b9f349846f16f0dea1548ff23e62d25dc8716ff9049bdf6",
+   "seed": 20261113
+  },
+  {
+   "bundle": 2,
+   "calibration_fold": 3,
+   "file": "outer2_cal3.joblib",
+   "threshold": 0.10298366798554624,
+   "sha256": "672550802d8c147cd32cf889db045aed28f673f9ca04fb62b1c3229d5e533ee8",
+   "seed": 20261113
+  },
+  {
+   "bundle": 3,
+   "calibration_fold": 0,
+   "file": "outer3_cal0.joblib",
+   "threshold": 0.0029716127897881526,
+   "sha256": "1533eb63b80682ef7ecc563b5a61b65c54a1e3a763a9e28381ed7d5ae1f0f01b",
+   "seed": 20261114
+  },
+  {
+   "bundle": 3,
+   "calibration_fold": 1,
+   "file": "outer3_cal1.joblib",
+   "threshold": 0.6858450416903866,
+   "sha256": "b36c610c0a62e534f9cc923725cac403eacadc01e209fbe9c576bac618deb409",
+   "seed": 20261114
+  },
+  {
+   "bundle": 3,
+   "calibration_fold": 2,
+   "file": "outer3_cal2.joblib",
+   "threshold": 0.0483920200074184,
+   "sha256": "db03a3b3e1464e9c84ca75490f1c87ab07411ff0d720871ab393bb3dce4e8d4c",
+   "seed": 20261114
+  },
+  {
+   "bundle": 4,
+   "calibration_fold": 0,
+   "file": "outer4_cal0.joblib",
+   "threshold": 0.22052869106604114,
+   "sha256": "aa070dbfd22f1ab6edc7969cc6083308c1c8c70656c44e91396c0078e3770151",
+   "seed": 20261115
+  },
+  {
+   "bundle": 4,
+   "calibration_fold": 1,
+   "file": "outer4_cal1.joblib",
+   "threshold": 0.5840427689890253,
+   "sha256": "17fe522262b82fdb6a55e63e0797e20620f05869c598568a51f694bfa1fff9d2",
+   "seed": 20261115
+  },
+  {
+   "bundle": 4,
+   "calibration_fold": 2,
+   "file": "outer4_cal2.joblib",
+   "threshold": 0.14235031709276802,
+   "sha256": "94c03bfaa822449a77e060574bf4a5a3ef595008036a2c21830292d99949304e",
+   "seed": 20261115
+  },
+  {
+   "bundle": 4,
+   "calibration_fold": 3,
+   "file": "outer4_cal3.joblib",
+   "threshold": 0.24414318011461464,
+   "sha256": "0c96173ce097ce84c990b5fc7c72c1124ac39298f6180a4ae9086b7a8a591370",
+   "seed": 20261115
+  }
+ ],
+ "output_sha256": "9f7f50c6e9fa5e51ce395cc499172546c43ca2ade7f055e767fb677b3cd7fbdb"
+}

@@ -1,0 +1,14 @@
+{
+ "submission_current_model_compact.json": "8dfe0849a59af717800d07664c1294c56a0f786e5eaa2fce34468844248dc6b1",
+ "hybrid_hotspot_union_submission.json": "18a3ab7299739979f52874dfba0dcb6d3760af007c3a81b2176633f2f97a43d4",
+ "stack_v2_submission.json": "53525116294d822775d11477da9bfbd8a051275549a17e7f231638afdda1ee64",
+ "ir_color_classification.csv": "39ab3dd68201e19b2818492eb8ce9efbd0cf82b254e094d806fbe4c96560aea9",
+ "submission_final_hybrid_v1.json": "8a6f86de87996c58692b3be2b3776404f46d294db0fc7d6d654056e142af9d59",
+ "submission_final_hybrid_v2_eodomain.json": "3fda0db621a2daf77cb58b730ad856a4f6e12d361d503c9a3035ce5d8c2e2b10",
+ "submission_hotspot_union_conf_0.020.json": "5979e524836398b7775edfd6431d551227ef6c2d7eb3d3f9347235ee00b44ee1",
+ "M4": "f41b2269f8a298765ececb606b6078d4fdcc17c500fcc17342475c7388ef3097",
+ "submission_m7a_crack_scene.json": "ebd110036e5682c9f30acce99ad6b9cad87598be56c9a0ec561543238b011b05",
+ "submission_m7c_crack_scene_plus2.json": "0e56af19014742c7d595313e121377eaedaedea680521114b7f1c919236def5b",
+ "submission_m16a_graylow11.json": "6d1d18f775d7727c891f36feec5c9b46722f6a3c5a7d23a8a18f9fa8b7427fac",
+ "teammate_base_3class_last.pt": "1512fc606257e80a0ea57b7b7226b0f88d82e3ff357e8154fb05c0e34b9fdaa4"
+}

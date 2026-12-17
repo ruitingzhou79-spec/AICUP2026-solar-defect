@@ -1,0 +1,17 @@
+{
+ "test_ir_pseudocolor.csv": "b79996cee95b510df8dbc1df874363bb709e8c6c6d9bbc31b43bb134c110c113",
+ "ir_gray_png_set": "7e1b2eac08de0405d31dc02e225047998261572d7738bbddaec23205ad07399e",
+ "baseline_all_test_final.json": "6dbc5f045d9d1fd063b670bdc295a3df29100342fb3805a5dd1f98c8558fc481",
+ "baseline_all_test_final.pkl": "222ffd3f647784879b03325c59b9f53ef3e41a2d0f9d7ea1629c50a712b8ff6e",
+ "baseline_all_test_final_emb_EO.npz": {
+  "index": "19ff65f48dc418c20943fb8cb4ae43131cf14d768411bd40b94c6d37dcf145cb",
+  "emb": "3c024549ec1ebb3ed2628fafe21b6a6f1055b3ae7ceeff790e173d086b823c25"
+ },
+ "baseline_all_test_final_emb_EO_rest.npz": {
+  "index": "d3e3984e83678798a46e3bdbe04754b83718bbd56945b956e6ec87c94fda5d2a",
+  "emb": "4bc026f64209a224cdb453d58e3f8aafcba4fa6b95ec61cfae4324b023882271"
+ },
+ "stack_v2_submission.json": "53525116294d822775d11477da9bfbd8a051275549a17e7f231638afdda1ee64",
+ "hybrid_hotspot_union_submission.json": "18a3ab7299739979f52874dfba0dcb6d3760af007c3a81b2176633f2f97a43d4",
+ "reference_sha256": "8dfe0849a59af717800d07664c1294c56a0f786e5eaa2fce34468844248dc6b1"
+}

@@ -1,0 +1,3 @@
+Put the YOLO11m-seg baseline_all weight here as baseline_all_last.pt:
+copy core/models/teammate_base_3class/last.pt from AI_CUP_best_submission_0.6324079.zip (SHA-256 1512fc606257e80a0ea57b7b7226b0f88d82e3ff357e8154fb05c0e34b9fdaa4, 45,284,022 bytes).
+run_A0b.py checks the hash before it runs the YOLO step.

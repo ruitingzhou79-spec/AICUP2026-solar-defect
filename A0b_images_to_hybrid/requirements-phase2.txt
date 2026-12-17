@@ -1,0 +1,11 @@
+# Phase 2 (GPU server). Install torch first (see scripts/server/setup_env.sh), then:
+#   pip install -r requirements-phase2.txt
+ultralytics==8.4.177
+shapely==2.2.0
+bert-score==0.3.13
+transformers==5.19.0
+scipy
+scikit-learn
+pandas
+matplotlib
+pillow

@@ -1,0 +1,12 @@
+{
+ "decoder": "make_probe.py --rank fused --objective pooled --scenes (scene_corr 0.85), no smoothing",
+ "presence_threshold": -8.795796149708927,
+ "image_threshold_for_2nd_module": -9.65112948310782,
+ "threshold_source": "chosen by make_probe.py on out-of-fold TRAINING candidates (pooled image-level F1, scene blend); no test data",
+ "oof_image_f1": 0.8263002944062807,
+ "oof_scene_blend_f1": 0.8473895582329317,
+ "scene_corr": 0.85,
+ "models_file": "decode_cache.pkl",
+ "models_sha256": "8c79386b5abdcb31b42abc31ebbc14d95e9b5b815e0ab155ac5680cf048762d7",
+ "output_sha256": "4a4aa38ccf4d49aceaf36b9f46f803ae8cb19887048d2459ec1daa6c968fbbf9"
+}

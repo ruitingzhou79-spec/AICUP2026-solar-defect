@@ -1,0 +1,14 @@
+# Phase 0 (data audit) environment. CPU is enough. Versions = what the reports were produced with.
+# python >= 3.10;  pip install -r requirements-phase0.txt
+numpy==2.5.3
+opencv-python==4.10.0.82
+pillow==12.2.0
+scipy==1.18.1
+scikit-learn==1.9.1
+shapely==2.2.0
+matplotlib==3.10.9
+pandas==3.0.5
+torch==2.13.0            # CPU build is fine for BERTScore on ~130 sentences
+transformers==5.19.0
+bert-score==0.3.13
+sentence-transformers==6.1.0

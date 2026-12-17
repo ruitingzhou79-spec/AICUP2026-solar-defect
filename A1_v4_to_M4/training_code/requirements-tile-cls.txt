@@ -1,0 +1,9 @@
+# tile_cls experiment. Install into the existing aicup-seg environment (CUDA torch + torchvision already there).
+# ultralytics provides the bundled SAM 2.1 predictor used by scripts/tile_cls/sam2_refine.py.
+ultralytics==8.4.177
+scikit-learn
+scipy
+shapely==2.2.0
+opencv-python
+numpy
+pillow

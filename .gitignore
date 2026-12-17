@@ -1,0 +1,20 @@
+# official data and run outputs are not published
+/test/
+/data/
+/test_images.csv
+/submission/
+/results/*.json
+/results/*.log
+/results/A0b/
+/results/A1/
+/results/A1_*/
+/results/A2/
+/results/final_build/
+/results/ir_color_classifier/
+/results/EO_crack_oversample_x4/
+/results/EO_domain_aug/
+/results/IR_pseudocolor_aug_3class/
+/A0b_images_to_hybrid/outputs/phase0/
+/A0b_images_to_hybrid/derived/ir_gray/
+/.venv*/
+__pycache__/

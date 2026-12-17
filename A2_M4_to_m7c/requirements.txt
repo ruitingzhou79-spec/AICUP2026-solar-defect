@@ -1,0 +1,8 @@
+# A2 — verified with Python 3.13.2 on Windows 11 (CPU only). These are the versions actually imported at run time.
+numpy==2.5.3
+scipy==1.18.1
+opencv-python==4.13.0.92
+shapely==2.2.0
+torch==2.14.1
+torchvision==0.29.1
+pillow==12.2.0
